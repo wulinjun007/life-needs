@@ -1,6 +1,6 @@
 """Build the no-dependencies static site using Python 3.9+."""
 from pathlib import Path
-import json,html,os,re
+import json,html,os,re,hashlib
 from collections import Counter
 os.chdir(Path(__file__).resolve().parent)
 def load(k): return json.loads(Path('content',k+'.json').read_text(encoding='utf8'))
@@ -19,6 +19,8 @@ def art(i):
  return f'<span class="art" aria-hidden="true" style="--x:{(i%4)*100/3:.4f}%;--y:{int(i/4)*100}%"></span>'
 def navlink(label,url,active):
  return f'<a href="{url}"'+(' aria-current="page"' if active else '')+'>'+label+'</a>'
+def fingerprint(file):
+ return hashlib.sha256(Path('docs/assets',file).read_bytes()).hexdigest()[:10]
 def write(file,title,body,where='home',desc='从婴幼儿到晚年，探索 7 个人生阶段的 51 个生活问题。用马斯洛的五层需求理解每个年龄的期待与担忧。'):
  nav=''.join(navlink(l,u,where==c) for l,u,c in [('首页','./index.html','home'),('人生阶段','index.html#stages','stages'),('问题库','library.html','library'),('五层需求','index.html#needs','needs'),('参考资料','sources.html','sources')])
  logo='<a href="./index.html" class="brand"><img src="assets/map.svg" alt="" width="33" height="32">人生需求地图</a>'
@@ -29,7 +31,7 @@ def write(file,title,body,where='home',desc='从婴幼儿到晚年，探索 7 �
 <title>{t}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:title" content="{t}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="https://wulinjun007.github.io/life-needs/assets/journey.webp">
 <link rel="icon" type="image/svg+xml" href="assets/map.svg"><script>try{{if(localStorage.getItem('needs.theme')==='dark')document.documentElement.dataset.theme='dark'}}catch(e){{}}</script>
-<link rel="stylesheet" href="assets/site.css"><script defer src="assets/app.js"></script></head>
+<link rel="stylesheet" href="assets/site.css?v={fingerprint("site.css")}"><script defer src="assets/app.js?v={fingerprint("app.js")}"></script></head>
 <body class="{where}"><a href="#content" class="skip">跳至主要内容</a>
 <header><div class="wrap bar">{logo}<nav id="nav" aria-label="主导航">{nav}</nav><div class="tools">
 <a class="tool" aria-label="搜索问题" title="搜索问题" href="library.html#search">{I('search',21)}</a>
@@ -104,7 +106,7 @@ def library(saved=False):
  emptytxt='在文章标题旁点按书签，就能在这里继续阅读。' if saved else '试试更短的关键词，或者减少一个筛选条件。'
  write('saved' if saved else 'library',title,f"""
  <div class="wrap slim directory"><h1>{title}</h1><p class="lead">{hint}</p>
- <div class="filters"{' hidden' if saved else ''}><div class="query">{I('search',23)}<input type="search" id="search" placeholder="搜索问题，例如分离焦虑、职业迷茫" aria-label="搜索问题" autocomplete="off" maxlength="80"></div>
+ <div class="filters"{' hidden' if saved else ''}><div class="query">{I('search',23)}<input type="search" id="search" placeholder="搜分离焦虑、职业迷茫等" aria-label="搜索问题" autocomplete="off" maxlength="80"></div>
  <div class="selects">{picker}</div></div>
  <div class="count"><span role="status" id="total">共 51 个问题</span><button id="reset" hidden>清除筛选</button></div>
  <div class="empty" hidden>{I('save' if saved else 'search',36)}<h2>{empty}</h2><p>{emptytxt}</p>{link('library.html','浏览全部问题')}</div>

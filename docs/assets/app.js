@@ -95,7 +95,23 @@
     next.onclick=()=>move(1);prev.onclick=()=>move(-1);
     rail.addEventListener('scroll',flip,{passive:true});
     window.addEventListener('resize',flip);
-    flip();
+    rail.addEventListener('click',e=>{
+      const card=e.target.closest('.stage');
+      if(card) {
+        try { history.replaceState({stage:all('.stage',rail).indexOf(card)},'') } catch {}
+      }
+    });
+    function restoreRail(){
+      const card=all('.stage',rail)[history.state?.stage];
+      if(card) {
+        const b=card.getBoundingClientRect(),r=rail.getBoundingClientRect();
+        if(b.right>r.right)rail.scrollLeft+=b.right-r.right+4;
+        if(b.left<r.left)rail.scrollLeft-=r.left-b.left+4;
+      }
+      flip();
+    }
+    window.addEventListener('pageshow',restoreRail);
+    restoreRail();
     const levels=all('.level'),panels=all('.need-panel');
     levels.forEach(b=>b.onclick=()=>{
       levels.forEach(btn=>btn.setAttribute('aria-pressed',String(btn===b)));
@@ -115,7 +131,7 @@
     const rows=all('.directory .row'), filters=all('select'),reset=$('#reset'),counter=$('#total');
     const simplify=t=>t.normalize('NFKC').toLowerCase().replace(/[\s“”‘’、，。！？：,.?!:「」—-]/g,'');
     const synonyms=[['职业迷茫','工作迷茫','转行','择业','入错行'],['退休','晚年','老年'],['上幼儿园','入园','幼儿园'],['分手','失恋','婚恋'],['长相','容貌','外貌'],['霸凌','欺凌','欺负','排挤','孤立'],['入学','上学'],['死亡','离世','去世'],['衰老','变老','老去'],['宝宝','婴儿','婴幼儿']];
-    const keys=rows.map(r=>simplify(r.innerText+' '+r.textContent+' '+r.dataset.terms));
+    const keys=rows.map(r=>simplify(r.textContent+' '+r.dataset.terms));
     function filter(write=false) {
       const bookmarks=saved();
       const params=new URLSearchParams();
