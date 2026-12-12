@@ -1,0 +1,122 @@
+[
+  {
+    "title": "dreamingechoes/awesome-mental-health",
+    "url": "https://github.com/dreamingechoes/awesome-mental-health",
+    "stars": 3702,
+    "note": "按资源类型给出目录和使用边界。采用带用途说明的资料索引，避免把职场材料推广到所有年龄。"
+  },
+  {
+    "title": "Flaque/quirk",
+    "url": "https://github.com/Flaque/quirk",
+    "stars": 2287,
+    "note": "思绪记录强调低负担和隐私。借鉴可选自查与免登录，项目已停止维护，不作为治疗推荐。"
+  },
+  {
+    "title": "ifmeorg/ifme",
+    "url": "https://github.com/ifmeorg/ifme",
+    "stars": 1651,
+    "note": "从与可信任者分享经历出发。给陪伴者具体说法，不引入社区账号。"
+  },
+  {
+    "title": "jean-voila/FeurStagram",
+    "url": "https://github.com/jean-voila/FeurStagram",
+    "stars": 1541,
+    "note": "减少信息流干扰。只借鉴专注阅读，不涉及客户端改动。"
+  },
+  {
+    "title": "XargsUK/awesome-adhd",
+    "url": "https://github.com/XargsUK/awesome-adhd",
+    "stars": 502,
+    "note": "按主题整理 ADHD 资源。参考分类，不据此判断个体。"
+  },
+  {
+    "title": "DharminJoshi/Final-Year-Project-Ideas-2025",
+    "url": "https://github.com/DharminJoshi/Final-Year-Project-Ideas-2025",
+    "stars": 385,
+    "note": "项目选题合集，和年龄需求的联系较弱。"
+  },
+  {
+    "title": "SteveKGYang/MentalLLaMA",
+    "url": "https://github.com/SteveKGYang/MentalLLaMA",
+    "stars": 327,
+    "note": "语言模型研究关注可解释性。本站不根据文字预测健康状态。"
+  },
+  {
+    "title": "samdark/opensource-hate",
+    "url": "https://github.com/samdark/opensource-hate",
+    "stars": 307,
+    "note": "开源社群负面交流个案。可提醒注意尊重，不能推论患病率。"
+  },
+  {
+    "title": "scutcyr/SoulChat2.0",
+    "url": "https://github.com/scutcyr/SoulChat2.0",
+    "stars": 266,
+    "note": "研究咨询对话的拟真性。本站只提供生活对话示例。"
+  },
+  {
+    "title": "iamarunbrahma/finetuned-qlora-falcon7b-medical",
+    "url": "https://github.com/iamarunbrahma/finetuned-qlora-falcon7b-medical",
+    "stars": 264,
+    "note": "模型微调示例，不用训练数据背书健康建议。"
+  },
+  {
+    "title": "CAS-SIAT-XinHai/CPsyCoun",
+    "url": "https://github.com/CAS-SIAT-XinHai/CPsyCoun",
+    "stars": 263,
+    "note": "中文咨询多轮对话的构造与评测。关注对话语境，未接入模型。"
+  },
+  {
+    "title": "Rogendo/Mental-health-Chatbot",
+    "url": "https://github.com/Rogendo/Mental-health-Chatbot",
+    "stars": 214,
+    "note": "多语言聊天工具。信息入口有启发，未采用自动咨询。"
+  },
+  {
+    "title": "bradfrost/skills",
+    "url": "https://github.com/bradfrost/skills",
+    "stars": 200,
+    "note": "多用途个人工作流。与任务仅有部分主题重合。"
+  },
+  {
+    "title": "sepandhaghighi/nafas",
+    "url": "https://github.com/sepandhaghighi/nafas",
+    "stars": 199,
+    "note": "聚焦单一练习。参考把活动拆小，不使用其呼吸训练参数。"
+  },
+  {
+    "title": "txga01Lwz/shendeng",
+    "url": "https://github.com/txga01Lwz/shendeng",
+    "stars": 196,
+    "note": "生活处境分类带来选题线索，未把其理论作为医学依据。"
+  },
+  {
+    "title": "Emo-gml/Awesome-Mental-Health-LLMs",
+    "url": "https://github.com/Emo-gml/Awesome-Mental-Health-LLMs",
+    "stars": 146,
+    "note": "心理健康大模型综述索引。可按研究问题回溯原文。"
+  },
+  {
+    "title": "muhammadalicusit56-glitch/otto-cognitive-nudge",
+    "url": "https://github.com/muhammadalicusit56-glitch/otto-cognitive-nudge",
+    "stars": 142,
+    "note": "承诺追踪工具。借鉴可执行的小行动，不做追踪与打卡。"
+  },
+  {
+    "title": "MetcalfSolutions/Satori",
+    "url": "https://github.com/MetcalfSolutions/Satori",
+    "stars": 129,
+    "note": "反思提示与本地保存可供参考，不使用精神传统解释个体。"
+  },
+  {
+    "title": "ruiyiw/patient-psi",
+    "url": "https://github.com/ruiyiw/patient-psi",
+    "stars": 121,
+    "note": "模拟患者供训练研究，不把模拟结果当读者验证。"
+  },
+  {
+    "title": "theimpossibleastronaut/awesome-mentalhealth",
+    "url": "https://github.com/theimpossibleastronaut/awesome-mentalhealth",
+    "stars": 121,
+    "note": "区分组织、书籍与工具。把研究资料和开源产品分栏列出。"
+  }
+]

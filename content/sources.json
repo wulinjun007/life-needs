@@ -1,0 +1,344 @@
+{
+  "theory": {
+    "org": "A. H. Maslow · 1943",
+    "title": "人类动机理论",
+    "url": "https://psychclassics.yorku.ca/Maslow/motivation.htm",
+    "note": "原论文提出五组基本需求，也讨论了需求次序的例外、部分满足和行为的多种动机。"
+  },
+  "global": {
+    "org": "伊利诺伊大学 · Tay 与 Diener 研究解读 · 2011",
+    "title": "世界各地的需求与主观幸福感",
+    "url": "https://news.illinois.edu/researchers-look-for-ingredients-of-happiness-around-the-world/",
+    "note": "研究覆盖 123 个国家。具体需求的满足与幸福感之间的关联，大多独立于其他需求是否得到满足。研究没有为年龄段划定固定需求。论文 DOI 10.1037/a0023779。"
+  },
+  "history": {
+    "org": "John Ballard · Psychology Today · 2026",
+    "title": "关于马斯洛金字塔的几种误读",
+    "url": "https://www.psychologytoday.com/us/blog/expanding-our-potential/202606/misconceptions-about-maslows-pyramid",
+    "note": "2019 年研究的共同作者回顾档案考证，指出金字塔图形为后人所绘。原研究 DOI 10.5465/amle.2017.0351。"
+  },
+  "support": {
+    "org": "烟台市人民政府",
+    "title": "心理健康素养十条",
+    "url": "https://www.yantai.gov.cn/art/2025/5/22/art_96160_3256076.html",
+    "note": "转载国家卫生健康委的科普材料，涉及睡眠变化、及时评估与主动求助。"
+  },
+  "stress": {
+    "org": "世界卫生组织",
+    "title": "如何理解和应对压力",
+    "url": "https://www.who.int/zh/news-room/questions-and-answers/item/stress",
+    "note": "解释压力反应的个体差异、日常应对和需要寻求支持的情况。"
+  },
+  "work": {
+    "org": "世界卫生组织",
+    "title": "工作场所精神卫生",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-at-work",
+    "note": "工作量、支援、职责清晰度与工作稳定性都值得纳入工作压力的评估。"
+  },
+  "bond": {
+    "org": "英国 NHS",
+    "title": "维持健康的关系和心理状态",
+    "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/maintaining-healthy-relationships-and-mental-wellbeing/",
+    "note": "介绍主动倾听、表达感受、设定界限和处理关系冲突。"
+  },
+  "esteem": {
+    "org": "英国 NHS",
+    "title": "如何改善低自尊",
+    "url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/raise-low-self-esteem/",
+    "note": "介绍怎样识别对自己的负面看法，用生活中的证据检验它，并尝试小挑战。"
+  },
+  "skill": {
+    "org": "英国国家职业服务中心",
+    "title": "盘点和发展技能",
+    "url": "https://nationalcareers.service.gov.uk/careers-advice/identifying-skills-and-upskilling",
+    "note": "从过去的经验了解可迁移的技能，再用目标工作所需的能力决定下一步。"
+  },
+  "cash": {
+    "org": "美国消费者金融保护局",
+    "title": "怎样理解财务福祉",
+    "url": "https://www.consumerfinance.gov/consumer-tools/financial-well-being/about/",
+    "note": "从日常收支、意外开支、目标进展和选择空间四方面理解经济安全感。适用于自我梳理，具体制度以当地为准。"
+  },
+  "worry": {
+    "org": "英国 NHS",
+    "title": "把担忧分成能处理和暂时难以处理的事",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries/",
+    "note": "介绍记录担心、区分现实问题与假设性担心、为能处理的事制订计划。"
+  },
+  "try": {
+    "org": "英国国家职业服务中心",
+    "title": "如何获得工作体验",
+    "url": "https://nationalcareers.service.gov.uk/careers-advice/types-of-work-experience",
+    "note": "通过岗位观察、志愿活动或实际体验了解一份工作和所属行业。"
+  },
+  "grow": {
+    "org": "英国 NHS",
+    "title": "改善心理状态的五个日常方向",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/",
+    "note": "把学习新技能、与人建立联系和帮助他人放回日常生活，也可以从小事开始。"
+  },
+  "a1": {
+    "org": "英国 NHS",
+    "title": "五岁以下儿童何时需要紧急就医",
+    "note": "列出呼吸困难、异常肤色、难以唤醒和小月龄婴儿发热等危险信号。",
+    "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+  },
+  "a2": {
+    "org": "英国 NHS",
+    "title": "宝宝哭闹时的安抚与求助",
+    "note": "区分常见哭闹诱因与异常表现，并说明照护者快失控时怎样保证宝宝安全。",
+    "url": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/"
+  },
+  "a3": {
+    "org": "英国 NHS",
+    "title": "婴幼儿的分离焦虑",
+    "note": "解释分离不安与怕生，介绍短暂分开练习以及需要咨询的情况。",
+    "url": "https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/"
+  },
+  "a4": {
+    "org": "美国 CDC",
+    "title": "婴幼儿饥饿与饱足的信号",
+    "note": "按月龄列举寻找奶源、闭嘴、转头等进食线索，提醒照护者尊重饱足信号。",
+    "url": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html"
+  },
+  "a5": {
+    "org": "英国 NHS",
+    "title": "宝宝什么时候需要暂停互动",
+    "note": "介绍清醒程度、转开头、打哈欠等线索，以及降低刺激的方法。",
+    "url": "https://www.nhs.uk/best-start-in-life/baby/baby-basics/bonding-with-your-baby/understanding-your-baby/"
+  },
+  "a6": {
+    "org": "联合国儿童基金会",
+    "title": "怎样理解亲子依恋",
+    "note": "说明在喂养和安慰中回应宝宝的信号，如何帮助孩子建立安全感。",
+    "url": "https://www.unicef.org/parenting/child-care/what-you-need-know-about-parent-child-attachment"
+  },
+  "a7": {
+    "org": "美国 CDC",
+    "title": "让日常安排变得可预期",
+    "note": "为幼儿家庭示范怎样简化流程、兑现约定并提前说明变化。",
+    "url": "https://www.cdc.gov/parenting-toddlers/structure-rules/"
+  },
+  "a8": {
+    "org": "美国儿科学会",
+    "title": "宝宝开始怕生了",
+    "note": "以九个月左右的宝宝为例，介绍对陌生人和环境的反应。",
+    "url": "https://www.healthychildren.org/english/ages-stages/baby/pages/emotional-and-social-development-8-12-months.aspx"
+  },
+  "a9": {
+    "org": "哈佛大学儿童发展中心",
+    "title": "与孩子有来有回的五步互动",
+    "note": "从留意孩子的兴趣开始，示范如何接续、等待并识别互动的结束。",
+    "url": "https://developingchild.harvard.edu/resources/guide/5-steps-for-brain-building-serve-and-return/"
+  },
+  "a10": {
+    "org": "美国儿科学会",
+    "title": "帮大孩子适应新生儿的到来",
+    "note": "说明学龄前孩子为何争取注意力，以及单独相处和参与照料的价值。",
+    "url": "https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx"
+  },
+  "a11": {
+    "org": "美国 CDC",
+    "title": "倾听幼儿并回应他们的感受",
+    "note": "建议用表情、动作和语言回应感受，给孩子选择是否拥抱的空间。",
+    "url": "https://www.cdc.gov/parenting-toddlers/communication/"
+  },
+  "a12": {
+    "org": "联合国儿童基金会",
+    "title": "清楚、温和地教孩子守规则",
+    "note": "讲解一对一相处、明确期待和用平静可行的后果帮助孩子学习。",
+    "url": "https://www.unicef.org/parenting/child-care/how-discipline-your-child-smart-and-healthy-way"
+  },
+  "a13": {
+    "org": "联合国儿童基金会",
+    "title": "与孩子有效沟通的九个方法",
+    "note": "用倾听、具体肯定和针对行为的反馈帮助孩子感受到尊重。",
+    "url": "https://www.unicef.org/parenting/child-care/9-tips-for-better-communication"
+  },
+  "a14": {
+    "org": "美国儿科学会",
+    "title": "学龄前的友谊、分享与合作",
+    "note": "讲解小组游戏中怎样学习分享、轮流和解决冲突。",
+    "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Social-Development-In-Preschoolers.aspx"
+  },
+  "a15": {
+    "org": "联合国儿童基金会",
+    "title": "陪孩子做好入园准备",
+    "note": "提供参观幼儿园、在家模拟和简短告别等过渡办法。",
+    "url": "https://www.unicef.org/lac/en/how-to-prepare-your-child-for-preschool"
+  },
+  "a16": {
+    "org": "英国 NHS",
+    "title": "孩子焦虑时，何时该寻求帮助",
+    "note": "介绍倾听孩子担忧的方法，并指出焦虑持续影响日常生活时需要支持。",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/"
+  },
+  "a17": {
+    "org": "澳大利亚维多利亚州卫生部门",
+    "title": "孩子怕黑和怕怪物怎么办",
+    "note": "建议理解孩子的恐惧、留意屋里的影子，避免用反复搜寻来安慰。",
+    "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/fear-and-anxiety-children"
+  },
+  "a18": {
+    "org": "联合国儿童基金会",
+    "title": "如何识别和制止欺凌",
+    "note": "解释重复伤害、力量差距等特点，建议倾听孩子并联系学校共同干预。",
+    "url": "https://www.unicef.org/parenting/child-care/bullying"
+  },
+  "c1": {
+    "org": "NHS 英国国家医疗服务体系",
+    "title": "陪孩子应对考试压力",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/help-your-child-beat-exam-stress/",
+    "note": "介绍考试前后的压力信号，以及怎样安排休息、讨论成绩和寻求学校支持。"
+  },
+  "c2": {
+    "org": "Nemours KidsHealth",
+    "title": "孩子的自尊如何建立",
+    "url": "https://kidshealth.org/en/parents/self-esteem.html",
+    "note": "通过给孩子练习机会、描述具体努力和避免严厉批评，支持孩子发展自信。"
+  },
+  "c3": {
+    "org": "CDC 美国疾控中心",
+    "title": "在课堂中促进同伴连接",
+    "url": "https://www.cdc.gov/classroom-management/approaches/peer-connection-support.html",
+    "note": "介绍如何设计合作活动，让学生有机会相互认识、练习帮助和接纳同伴。"
+  },
+  "c4": {
+    "org": "UNICEF 联合国儿童基金会",
+    "title": "发生欺凌后怎样联系学校",
+    "url": "https://www.unicef.org/parenting/child-care/how-talk-school-about-bullying",
+    "note": "说明如何与孩子和学校讨论具体情况，安排后续行动，跟进安全措施。"
+  },
+  "c5": {
+    "org": "UNICEF 联合国儿童基金会",
+    "title": "遭遇网络欺凌怎么办",
+    "url": "https://www.unicef.org/stories/how-to-stop-cyberbullying",
+    "note": "介绍向可信任的大人求助、保留记录和使用平台举报功能的做法。"
+  },
+  "c6": {
+    "org": "UNICEF 联合国儿童基金会",
+    "title": "青春期与身体意象",
+    "url": "https://www.unicef.org/parenting/mental-health/teens-body-image",
+    "note": "讨论社交比较、外貌评价与身体感受的关联，以及哪些饮食和生活变化值得关注。"
+  },
+  "c7": {
+    "org": "UNICEF 联合国儿童基金会",
+    "title": "和青少年沟通的十一条建议",
+    "url": "https://www.unicef.org/parenting/child-care/11-tips-communicating-your-teen",
+    "note": "通过开放式提问、复述和确认感受，了解青少年的想法。"
+  },
+  "c8": {
+    "org": "美国儿科学会",
+    "title": "青少年怎样辨认健康的关系",
+    "url": "https://www.healthychildren.org/English/ages-stages/teen/dating-sex/pages/Expect-Respect-Healthy-Relationships.aspx",
+    "note": "列出尊重边界、保有独立生活等健康关系特征，以及控制、威胁等警讯。"
+  },
+  "c11": {
+    "org": "NHS 英国国家医疗服务体系",
+    "title": "担心青少年的状态时",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/worried-about-your-teenager/",
+    "note": "提示家长留意行为、饮食、情绪等改变，提供交流和寻求帮助的建议。"
+  },
+  "c12": {
+    "org": "CDC 美国疾控中心",
+    "title": "家长如何与青少年约定边界",
+    "url": "https://www.cdc.gov/healthy-youth-parent-resources/positive-parental-practices/parental-monitoring.html",
+    "note": "介绍父母如何通过开放的沟通、明确的规则与约定，了解青少年的去向和活动。"
+  },
+  "c13": {
+    "org": "CDC 美国疾控中心",
+    "title": "怎样支持青少年学习独立",
+    "url": "https://www.cdc.gov/parenting-teens/tips-encouraging-independence/index.html",
+    "note": "介绍父母如何提供适合年龄的决策机会，让青少年练习做选择和承担责任。"
+  },
+  "c14": {
+    "org": "CDC 美国疾控中心",
+    "title": "给青少年具体的肯定",
+    "url": "https://www.cdc.gov/parenting-teens/tips-praising-teens/index.html",
+    "note": "说明怎样留意青少年的努力和改变，给出具体、真诚的反馈。"
+  },
+  "c15": {
+    "org": "英国国家职业服务中心",
+    "title": "陪年轻人探索职业方向",
+    "url": "https://nationalcareers.service.gov.uk/careers-advice/helping-young-people-make-education-and-career-choices",
+    "note": "建议从技能和兴趣出发，比较教育与职业选项。具体学制和申请方式仅适用于当地。"
+  },
+  "f2": {
+    "org": "英国国家医疗服务体系",
+    "title": "让照护者有机会休息",
+    "url": "https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/",
+    "note": "介绍亲友替班、日间照护和短期替代照护等方式，英国服务的申请条件仅适用于当地。"
+  },
+  "f4": {
+    "org": "英国国家医疗服务体系",
+    "title": "识别家庭暴力并寻求支持",
+    "url": "https://www.nhs.uk/live-well/getting-help-for-domestic-violence/",
+    "note": "家庭暴力包括情感、身体和性方面的侵害，遇到危险应优先寻求当地紧急援助。"
+  },
+  "f6": {
+    "org": "英国国家医疗服务体系",
+    "title": "疲倦的常见原因及就医时机",
+    "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/",
+    "note": "持续且原因不明的疲劳、影响日常的疲劳或伴有其他症状的疲劳值得就医评估。"
+  },
+  "f9": {
+    "org": "美国消费者金融保护局",
+    "title": "个人与家庭收支记录工具",
+    "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+    "note": "提供收入记录、支出追踪与账单日历工具，适合借鉴记录方法。"
+  },
+  "f10": {
+    "org": "世界卫生组织",
+    "title": "老龄化与健康",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health",
+    "note": "说明晚年能力的个体差异，以及环境支持、继续学习和参与社区的价值。"
+  },
+  "f11": {
+    "org": "英国国家医疗服务体系",
+    "title": "预防跌倒与跌倒后的求助",
+    "url": "https://www.nhs.uk/conditions/falls/",
+    "note": "列出居家防跌措施，以及跌倒后无法起身或疑有头、背、颈、髋部损伤等紧急情况。"
+  },
+  "f12": {
+    "org": "世界卫生组织",
+    "title": "老年人的精神健康",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-of-older-adults",
+    "note": "讨论退休、丧亲、照护压力与孤独，列出同伴支持、社区活动等参与方式。"
+  },
+  "f13": {
+    "org": "英国国家医疗服务体系",
+    "title": "如何与亲友谈论临终和照护意愿",
+    "url": "https://www.nhs.uk/tests-and-treatments/end-of-life-care/your-wellbeing/starting-to-talk-about-your-illness/",
+    "note": "面向获知疾病进入终末期的人，介绍如何征求谈话意愿、表达担心和分次交谈。"
+  },
+  "f14": {
+    "org": "中国民政部",
+    "title": "《居家养老上门服务基本规范》发布说明",
+    "url": "https://app.www.gov.cn/govdata/gov/202310/22/508577/article.html",
+    "note": "介绍生活照料、探访关爱、适老化改造等服务和评估流程。具体供应和费用需在当地确认。"
+  },
+  "f15": {
+    "org": "世界卫生组织",
+    "title": "促进代际接触的实践指南",
+    "url": "https://www.who.int/publications/i/item/9789240070264",
+    "note": "介绍如何组织不同年龄的人共同参与活动，促进相互理解和尊重。"
+  },
+  "f16": {
+    "org": "英国国家医疗服务体系",
+    "title": "孩子因焦虑受影响时如何求助",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-disorders-in-children/",
+    "note": "当担忧持续影响上学、家庭生活或交友时，可向医生和学校求助。"
+  },
+  "f17": {
+    "org": "英国国家医疗服务体系",
+    "title": "面对焦虑和恐惧，何时寻求帮助",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/",
+    "note": "说明焦虑和恐惧可怎样影响生活，以及难以应对时的求助方式。"
+  },
+  "f18": {
+    "org": "英国国家医疗服务体系",
+    "title": "持续低落和兴趣减退",
+    "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+    "note": "介绍持续兴趣减退、情绪低落等值得留意的表现，不能只凭单一信号判断。"
+  }
+}
